@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: cloud-termux
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
